@@ -17,7 +17,7 @@ All projects target the **STM32F103C6Ux** and are built with STM32CubeIDE.
 | 2 | Timer interrupts, 7-segment and LED matrix (10 exercises) | [`Lab2/`](workspace_1.7.0/Lab2/) – `.ioc` + `main.c` snapshots | [`Lab2/`](Proteus_Project/Lab2/) |
 | 3 | Buttons and switches – traffic light with mode buttons | [`Lab3/Lab3_exercises`](workspace_1.7.0/Lab3/Lab3_exercises/) – `.ioc` + application `Core` sources | [`Lab3/`](Proteus_Project/Lab3/) |
 | 4 | Cooperative scheduler | [`Lab4/Lab4_exercises`](workspace_1.7.0/Lab4/Lab4_exercises/) – `.ioc` + scheduler and `main.c` | [`Lab4/`](Proteus_Project/Lab4/) ([preview](Proteus_Project/Lab4/lab4.png)) |
-| 5 | UART | – | – |
+| 5 | UART – flow and error control | [`Lab5/Lab5_exercises`](workspace_1.7.0/Lab5/Lab5_exercises/) – `.ioc` + parser/UART FSMs and `main.c` | – |
 
 Only the CubeMX configuration (`.ioc`) and hand-written sources are committed.
 Drivers, startup code, linker scripts, IDE project files, and other files that
